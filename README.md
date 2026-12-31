@@ -1,6 +1,8 @@
 # EduFlow AI
 
-Plataforma backend para automação de operações acadêmicas, substituindo alterações manuais via SQL por APIs seguras, trilhas de auditoria, controle de acesso por perfil e análise de solicitações com apoio de IA.
+Uma solicitação de matrícula passa por validação, autorização e registro de auditoria. O EduFlow reúne essas etapas em uma API FastAPI com PostgreSQL e oferece uma interface React para a equipe acadêmica.
+
+[Como rodar com Docker](#como-rodar-com-docker) · [Regras de negócio](#regras-de-negócio) · [Testes](#testes) · [Telas](#telas)
 
 ## Sobre o projeto
 
@@ -327,7 +329,7 @@ O frontend React foi criado para ser a experiência principal do produto. Ele in
 - interface em Português BR;
 - visual leve, colorido e profissional.
 
-## Screenshots
+## Telas
 
 ### Login
 
